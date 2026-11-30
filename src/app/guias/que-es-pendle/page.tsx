@@ -686,7 +686,9 @@ export default function QueEsPendlePage() {
                 y otros rendimientos de fuera de la cadena. El 5 de noviembre de
                 2026, DefiLlama le asignaba unos 8 millones de dólares de TVL
                 (el colateral depositado), unos 152 millones de interés abierto
-                y unos 887 millones de volumen de perpetuos en 30 días. Los
+                y unos 887 millones de volumen de perpetuos en 30 días (en la
+                consulta del 30 de noviembre, el volumen en 30 días ya aparecía
+                en unos 1.357 millones: es una cifra muy volátil). Los
                 términos de uso de Pendle prohíben usar Boros a los usuarios de
                 Estados Unidos. Es un producto de derivados con apalancamiento
                 que esta guía no desarrolla y que no es para empezar; si no

@@ -320,7 +320,7 @@ export default function RobinhoodChainPage() {
                   ],
                   [
                     "Stock Tokens",
-                    "Disponibles en Robinhood Wallet en más de 120 países, según cada jurisdicción. Excluidos: Estados Unidos, Canadá, Reino Unido, Suiza, Emiratos Árabes Unidos y países sancionados.",
+                    "Disponibles en Robinhood Wallet en más de 120 países, según cada jurisdicción. Excluidos: Estados Unidos, Canadá, Reino Unido, Suiza y países sancionados; el comunicado de lanzamiento añade Emiratos Árabes Unidos, aunque la página oficial de jurisdicciones restringidas no lo lista.",
                     "España no figura entre las exclusiones que publica Robinhood, pero ninguna fuente oficial la cita expresamente: compruébalo en la app.",
                   ],
                   [
